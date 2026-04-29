@@ -1,0 +1,2 @@
+"""User setting storage."""
+
